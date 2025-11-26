@@ -10,12 +10,8 @@ wheels/
 .venv
 
 # Video files
-cattle.mp4
-crosswalk.mp4
-dogs.mp4
-drone.mp4
+*.mp4
 
 # YOLO models
-yolo11m.pt
-yolo11s.pt
-yolov8m.pt
+*.pt
+*.mlpackage
